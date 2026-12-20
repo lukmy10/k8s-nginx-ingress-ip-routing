@@ -47,7 +47,9 @@ sudo ufw allow 80/tcp
 sudo ufw allow 8443/tcp
 ```
 
-### 2. AWS Security Groups (Allow TCP Port 80)
+### 2. AWS Security Groups (AWS Only — Allow TCP Port 80)
+
+> **Note for DigitalOcean users:** This step applies **only to AWS**. DigitalOcean Droplets do not enforce a VPC Security Group by default—configuring the host-level **UFW** firewall in Step 1 is sufficient.
 
 #### Option A: Via AWS CLI
 Run from your local machine to open port `80` on both `kserver-sg` and `knode-sg`:

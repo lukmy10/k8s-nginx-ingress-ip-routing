@@ -2,7 +2,7 @@
 
 Standalone **NGINX Ingress Controller** installation and hostless IP-based routing manifest designed for bare-metal / self-managed Kubernetes clusters without external cloud load balancers.
 
-Built as a modular companion to the **RWO (Ceph RBD)** deployment profile of [nextgen-v2-devops-platform-argocd-gitops-cephfs](https://github.com).
+Built as a modular companion to the **RWO (Ceph RBD)** deployment profile of [nextgen-v2-devops-platform-argocd-gitops-cephfs](https://github.com/lukmy10/nextgen-v2-devops-platform-argocd-gitops-cephfs).
 
 ---
 

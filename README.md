@@ -53,12 +53,12 @@ sudo ufw allow 8443/tcp
 Run from your local machine to open port `80` on both `kserver-sg` and `knode-sg`:
 ```bash
 for SG_NAME in kserver-sg knode-sg; do
-  SG_ID=\$(aws ec2 describe-security-groups \
-    --filters "Name=group-name,Values=\$SG_NAME" \
+  SG_ID=$(aws ec2 describe-security-groups \
+    --filters "Name=group-name,Values=$SG_NAME" \
     --query "SecurityGroups[0].GroupId" \
     --output text)
   aws ec2 authorize-security-group-ingress \
-    --group-id "\$SG_ID" \
+    --group-id "$SG_ID" \
     --protocol tcp \
     --port 80 \
     --cidr 0.0.0.0/0
